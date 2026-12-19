@@ -1,0 +1,31 @@
+# Upload THIS file to the ROOT repo (azaan0000.github.io), not inside /Azaan-khan/.
+# Search engines only read robots.txt from the top of the host.
+# If the root repo (ToolsHub) already has a robots.txt, keep its rules and just add
+# the last Sitemap line below.
+
+User-agent: *
+Allow: /
+
+# AI search and answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://azaan0000.github.io/Azaan-khan/sitemap.xml
